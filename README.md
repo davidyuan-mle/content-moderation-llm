@@ -1,6 +1,6 @@
 # Content Moderation LLM
 
-A production-style content moderation service using OpenAI GPT-4o.
+A production-style content moderation service using OpenAI GPT-4.
 
 ## Features
 
